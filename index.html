@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Timed Retirement Income Plan - Professional Financial Planning Tool">
+    <title>TRIP - Timed Retirement Income Plan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="branding">
+                <h1 class="logo">Complete Financial Wealth</h1>
+                <p class="subtitle">Timed Retirement Income Plan</p>
+            </div>
+            <div class="header-actions">
+                <span class="save-status" id="saveStatus">
+                    <span class="status-icon">✓</span>
+                    <span class="status-text">Saved</span>
+                </span>
+                <button class="btn btn-secondary" onclick="exportToExcel()" title="Export to Excel">
+                    📊 Export Excel
+                </button>
+                <button class="btn btn-secondary" onclick="window.print()" title="Print Report">
+                    🖨️ Print
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="tabs">
+        <button class="tab active" onclick="switchTab('dashboard')" data-tab="dashboard">
+            <span class="tab-icon">📊</span>
+            <span class="tab-label">Dashboard</span>
+        </button>
+        <button class="tab" onclick="switchTab('clients')" data-tab="clients">
+            <span class="tab-icon">👥</span>
+            <span class="tab-label">Client Info</span>
+        </button>
+        <button class="tab" onclick="switchTab('assets')" data-tab="assets">
+            <span class="tab-icon">💰</span>
+            <span class="tab-label">Assets</span>
+        </button>
+        <button class="tab" onclick="switchTab('liabilities')" data-tab="liabilities">
+            <span class="tab-icon">📉</span>
+            <span class="tab-label">Liabilities</span>
+        </button>
+        <button class="tab" onclick="switchTab('reports')" data-tab="reports">
+            <span class="tab-icon">📈</span>
+            <span class="tab-label">Reports</span>
+        </button>
+        <button class="tab" onclick="switchTab('about')" data-tab="about">
+            <span class="tab-icon">ℹ️</span>
+            <span class="tab-label">About TRIP</span>
+        </button>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="container">
+        
+        <!-- Dashboard Tab -->
+        <section id="tab-dashboard" class="tab-content active">
+            <div class="page-header">
+                <h2>Financial Summary Dashboard</h2>
+                <p>Overview of your retirement planning strategy</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card primary">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-content">
+                        <p class="stat-label">Total Assets</p>
+                        <h3 class="stat-value" id="totalAssets">$0</h3>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">📉</div>
+                    <div class="stat-content">
+                        <p class="stat-label">Total Liabilities</p>
+                        <h3 class="stat-value" id="totalLiabilities">$0</h3>
+                    </div>
+                </div>
+                <div class="stat-card success">
+                    <div class="stat-icon">📈</div>
+                    <div class="stat-content">
+                        <p class="stat-label">Net Worth</p>
+                        <h3 class="stat-value" id="netWorth">$0</h3>
+                    </div>
+                </div>
+                <div class="stat-card highlight">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-content">
+                        <p class="stat-label">Available for Retirement</p>
+                        <h3 class="stat-value" id="availableRetirement">$0</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h3 class="card-title">Client Overview</h3>
+                    <div class="client-summary" id="clientSummary">
+                        <p>Add client information to get started</p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Quick Actions</h3>
+                    <div class="action-buttons">
+                        <button class="btn btn-primary" onclick="switchTab('clients')">
+                            👥 Update Client Info
+                        </button>
+                        <button class="btn btn-primary" onclick="switchTab('assets')">
+                            💰 Manage Assets
+                        </button>
+                        <button class="btn btn-primary" onclick="switchTab('liabilities')">
+                            📉 Manage Liabilities
+                        </button>
+                        <button class="btn btn-secondary" onclick="switchTab('reports')">
+                            📊 View Full Report
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Client Information Tab -->
+        <section id="tab-clients" class="tab-content">
+            <div class="page-header">
+                <h2>Client Information</h2>
+                <p>Enter demographic and retirement information</p>
+            </div>
+
+            <form id="clientForm" class="form-grid">
+                <!-- Primary Client -->
+                <div class="card">
+                    <h3 class="card-title">Primary Client</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="primaryName">Name</label>
+                            <input type="text" id="primaryName" placeholder="Enter name" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="primaryAge">Current Age</label>
+                            <input type="number" id="primaryAge" min="18" max="120" placeholder="Age" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="primaryRetYear">Retirement Year</label>
+                            <input type="number" id="primaryRetYear" min="2024" max="2100" placeholder="Year" required>
+                        </div>
+                    </div>
+                    <div class="calculated-fields">
+                        <div class="calc-field">
+                            <span class="calc-label">Age at Retirement:</span>
+                            <span class="calc-value" id="primaryRetAge">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Client -->
+                <div class="card">
+                    <h3 class="card-title">Secondary Client</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="secondaryName">Name</label>
+                            <input type="text" id="secondaryName" placeholder="Enter name">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="secondaryAge">Current Age</label>
+                            <input type="number" id="secondaryAge" min="18" max="120" placeholder="Age">
+                        </div>
+                        <div class="form-group">
+                            <label for="secondaryRetYear">Retirement Year</label>
+                            <input type="number" id="secondaryRetYear" min="2024" max="2100" placeholder="Year">
+                        </div>
+                    </div>
+                    <div class="calculated-fields">
+                        <div class="calc-field">
+                            <span class="calc-label">Age at Retirement:</span>
+                            <span class="calc-value" id="secondaryRetAge">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Planning Type -->
+                <div class="card full-width">
+                    <h3 class="card-title">Planning Configuration</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="planningType">Planning Type</label>
+                            <select id="planningType">
+                                <option value="Joint">Joint</option>
+                                <option value="Single">Single</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-actions full-width">
+                    <button type="submit" class="btn btn-primary btn-large">
+                        💾 Save Client Information
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Assets Tab -->
+        <section id="tab-assets" class="tab-content">
+            <div class="page-header">
+                <h2>Assets</h2>
+                <p>Manage investment accounts and assets</p>
+                <button class="btn btn-primary" onclick="showAssetForm()">+ Add Asset</button>
+            </div>
+
+            <!-- Asset Form (Initially Hidden) -->
+            <div id="assetFormCard" class="card" style="display: none;">
+                <h3 class="card-title">
+                    <span id="assetFormTitle">Add New Asset</span>
+                    <button class="btn-close" onclick="hideAssetForm()">✕</button>
+                </h3>
+                <form id="assetForm">
+                    <input type="hidden" id="assetId">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="assetDescription">Description *</label>
+                            <input type="text" id="assetDescription" placeholder="e.g., Pershing IRA" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="assetOwner">Owner *</label>
+                            <select id="assetOwner" required>
+                                <option value="">Select Owner</option>
+                                <option value="Edward">Edward</option>
+                                <option value="Mary">Mary</option>
+                                <option value="Joint">Joint</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="assetRegistration">Registration Type *</label>
+                            <select id="assetRegistration" required>
+                                <option value="">Select Type</option>
+                                <option value="IRA: Traditional">IRA: Traditional</option>
+                                <option value="IRA: Roth">IRA: Roth</option>
+                                <option value="401k">401k</option>
+                                <option value="Non-Qualified">Non-Qualified</option>
+                                <option value="Real Estate">Real Estate</option>
+                                <option value="Annuity">Annuity</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="assetValue">Value ($) *</label>
+                            <input type="number" id="assetValue" min="0" step="0.01" placeholder="0.00" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="assetAvailable" checked>
+                                <span>Available for Retirement</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Save Asset</button>
+                        <button type="button" class="btn btn-secondary" onclick="hideAssetForm()">Cancel</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Assets Table -->
+            <div class="card">
+                <h3 class="card-title">Asset Portfolio</h3>
+                <div class="table-responsive">
+                    <table class="data-table" id="assetsTable">
+                        <thead>
+                            <tr>
+                                <th>Description</th>
+                                <th>Owner</th>
+                                <th>Registration Type</th>
+                                <th class="text-right">Value</th>
+                                <th class="text-center">Available</th>
+                                <th class="text-center">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="assetsList">
+                            <tr class="empty-state">
+                                <td colspan="6">No assets added yet. Click "Add Asset" to get started.</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="total-row">
+                                <td colspan="3"><strong>Total Assets</strong></td>
+                                <td class="text-right"><strong id="assetsTotalDisplay">$0.00</strong></td>
+                                <td colspan="2"></td>
+                            </tr>
+                            <tr class="total-row">
+                                <td colspan="3"><strong>Available for Retirement</strong></td>
+                                <td class="text-right"><strong id="assetsAvailableDisplay">$0.00</strong></td>
+                                <td colspan="2"></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Liabilities Tab -->
+        <section id="tab-liabilities" class="tab-content">
+            <div class="page-header">
+                <h2>Liabilities</h2>
+                <p>Manage debts and obligations</p>
+                <button class="btn btn-primary" onclick="showLiabilityForm()">+ Add Liability</button>
+            </div>
+
+            <!-- Liability Form (Initially Hidden) -->
+            <div id="liabilityFormCard" class="card" style="display: none;">
+                <h3 class="card-title">
+                    <span id="liabilityFormTitle">Add New Liability</span>
+                    <button class="btn-close" onclick="hideLiabilityForm()">✕</button>
+                </h3>
+                <form id="liabilityForm">
+                    <input type="hidden" id="liabilityId">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="liabilityDescription">Description *</label>
+                            <input type="text" id="liabilityDescription" placeholder="e.g., Mortgage" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="liabilityAmount">Amount ($) *</label>
+                            <input type="number" id="liabilityAmount" min="0" step="0.01" placeholder="0.00" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="liabilityType">Type</label>
+                            <select id="liabilityType">
+                                <option value="">Select Type</option>
+                                <option value="Mortgage">Mortgage</option>
+                                <option value="Real Estate">Real Estate</option>
+                                <option value="Auto Loan">Auto Loan</option>
+                                <option value="Credit Card">Credit Card</option>
+                                <option value="Personal Loan">Personal Loan</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Save Liability</button>
+                        <button type="button" class="btn btn-secondary" onclick="hideLiabilityForm()">Cancel</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Liabilities Table -->
+            <div class="card">
+                <h3 class="card-title">Liabilities Summary</h3>
+                <div class="table-responsive">
+                    <table class="data-table" id="liabilitiesTable">
+                        <thead>
+                            <tr>
+                                <th>Description</th>
+                                <th>Type</th>
+                                <th class="text-right">Amount</th>
+                                <th class="text-center">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="liabilitiesList">
+                            <tr class="empty-state">
+                                <td colspan="4">No liabilities added yet.</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="total-row">
+                                <td colspan="2"><strong>Total Liabilities</strong></td>
+                                <td class="text-right"><strong id="liabilitiesTotalDisplay">$0.00</strong></td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reports Tab -->
+        <section id="tab-reports" class="tab-content">
+            <div class="page-header">
+                <h2>Financial Reports</h2>
+                <p>Comprehensive retirement planning reports</p>
+            </div>
+
+            <div class="report-section">
+                <div class="card">
+                    <h3 class="card-title">Net Worth Statement</h3>
+                    <div class="report-content">
+                        <table class="report-table">
+                            <tbody>
+                                <tr>
+                                    <td>Total Assets</td>
+                                    <td class="text-right" id="reportAssets">$0.00</td>
+                                </tr>
+                                <tr>
+                                    <td>Total Liabilities</td>
+                                    <td class="text-right" id="reportLiabilities">($0.00)</td>
+                                </tr>
+                                <tr class="total-row">
+                                    <td><strong>Net Worth</strong></td>
+                                    <td class="text-right"><strong id="reportNetWorth">$0.00</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Retirement Readiness</h3>
+                    <div class="report-content">
+                        <table class="report-table">
+                            <tbody>
+                                <tr>
+                                    <td>Assets Available for Retirement</td>
+                                    <td class="text-right" id="reportAvailable">$0.00</td>
+                                </tr>
+                                <tr>
+                                    <td>Total Assets</td>
+                                    <td class="text-right" id="reportTotalAssets">$0.00</td>
+                                </tr>
+                                <tr class="total-row">
+                                    <td><strong>Percentage Available</strong></td>
+                                    <td class="text-right"><strong id="reportPercentage">0%</strong></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="report-actions">
+                <button class="btn btn-primary btn-large" onclick="exportToExcel()">
+                    📊 Export to Excel
+                </button>
+                <button class="btn btn-secondary btn-large" onclick="window.print()">
+                    🖨️ Print Report
+                </button>
+            </div>
+        </section>
+
+        <!-- About TRIP Tab -->
+        <section id="tab-about" class="tab-content">
+            <div class="page-header">
+                <h2>About TRIP</h2>
+                <p>Timed Retirement Income Plan Methodology</p>
+            </div>
+
+            <div class="about-content">
+                <div class="card">
+                    <h3 class="card-title">Overview</h3>
+                    <p>The Timed Retirement Income Plan (TRIP) is a comprehensive framework for managing retirement income. Our philosophy focuses on developing personalized financial plans that are independent of specific investment options.</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Three Time Segments</h3>
+                    <ul class="feature-list">
+                        <li><strong>Short-Term</strong> - Immediate needs and liquidity</li>
+                        <li><strong>Mid-Term</strong> - Medium-range income requirements</li>
+                        <li><strong>Long-Term</strong> - Future growth and legacy planning</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Five Segment Categories</h3>
+                    <ul class="feature-list">
+                        <li><strong>Lifetime Income</strong> - Guaranteed income sources</li>
+                        <li><strong>Fixed Income</strong> - Stable, predictable returns</li>
+                        <li><strong>Balanced</strong> - Mix of growth and stability</li>
+                        <li><strong>Long-Term Growth</strong> - Equity-based investments</li>
+                        <li><strong>Income & Growth and Alternative</strong> - Diversified strategies</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Investment Advisory Team</h3>
+                    <p><strong>Robert S Weissbein</strong> of Lincoln Investment<br>
+                    Financial Advisor</p>
+                    <p>
+                        📞 954.577.1913<br>
+                        ✉️ Bob@CompleteFinancialWealth.com<br>
+                        📍 2590 Northbrooke Plaza Dr, #301<br>
+                        Naples, FL 34119
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/calculations.js"></script>
+    <script src="js/export.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

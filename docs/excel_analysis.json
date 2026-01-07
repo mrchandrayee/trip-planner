@@ -1,0 +1,4556 @@
+{
+  "sheets": [
+    {
+      "name": "1",
+      "max_row": 33,
+      "max_column": 22,
+      "data_rows": [],
+      "merged_cells_count": 0
+    },
+    {
+      "name": "2",
+      "max_row": 30,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 5,
+          "cells": {
+            "A": {
+              "value": "Complete Financial Wealth",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Investment Advisory Team",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 6,
+          "cells": {
+            "A": {
+              "value": "Our Financial Services",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Robert S Weissbein of Lincoln Investment",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "A": {
+              "value": "We offer comprehensive financial planning and investment management for retirees and",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Financial Advisor",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 8,
+          "cells": {
+            "A": {
+              "value": "those nearing retirement.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "A": {
+              "value": "We are committed to helping you pursue your financial goals.",
+              "is_formula": false
+            },
+            "I": {
+              "value": "954.577.1913",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "A": {
+              "value": "Our philosophy focuses on developing personalized financial plans that are independent",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Bob@CompleteFinancialWealth.com",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "A": {
+              "value": "of specific investment options. Through our interview and data collection process we will",
+              "is_formula": false
+            },
+            "I": {
+              "value": "2590 Northbrooke Plaza Dr, #301",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "A": {
+              "value": "determine, among other things, your financial objectives, risk tolerance, tax status,",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Naples, FL 34119",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "A": {
+              "value": "current investment holdings, and asset allocation in order to prepare a hypothetical",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "A": {
+              "value": "financial illustration built on a custom framework for your retirement.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "A": {
+              "value": "This framework attempts to match short-term liabilities with short-term investment",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "A": {
+              "value": "strategies and long-term liabilities with long-term investment strategies.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "A": {
+              "value": "Our Culture",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "A": {
+              "value": "As part of our comprehensive services, we analyze current investment holdings for their",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "A": {
+              "value": "potential place in your financial strategy and make recommendations for improvement.",
+              "is_formula": false
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 0
+    },
+    {
+      "name": "3",
+      "max_row": 29,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 5,
+          "cells": {
+            "A": {
+              "value": "Timed Rtirement Income Plan: Overview",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "A": {
+              "value": "Three Time Segments",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Five Segment Categories",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 8,
+          "cells": {
+            "A": {
+              "value": "— Short-Term",
+              "is_formula": false
+            },
+            "H": {
+              "value": "— Lifetime Income",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "A": {
+              "value": "— Mid-Term",
+              "is_formula": false
+            },
+            "H": {
+              "value": "— Fixed Income",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "A": {
+              "value": "— Long-Term",
+              "is_formula": false
+            },
+            "H": {
+              "value": "— Balanced",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "H": {
+              "value": "— Long-Term Growth",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "H": {
+              "value": "— Income & Growth and Alternative",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "A": {
+              "value": "Advanced Planning Strategies",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Independent Investment Selection",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "A": {
+              "value": "Early Retirement, Employer Stock, Tax Strategies,",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Mutual Funds, Exchange-Traded Funds, Stocks,",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "A": {
+              "value": "Estate Planning, Future Investments, Sale of",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Fixed-Income Products, Annuities, REITs, Alternative",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "A": {
+              "value": "Business, Different Retirement Ages, Pension",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Investments, Insurance",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "A": {
+              "value": "Strategies",
+              "is_formula": false
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 0
+    },
+    {
+      "name": "4",
+      "max_row": 34,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 3,
+          "cells": {
+            "A": {
+              "value": "Our Process",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 4,
+          "cells": {
+            "A": {
+              "value": "Our process begins with developing a customized strategy for your financial situation and goals that",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 5,
+          "cells": {
+            "A": {
+              "value": "selection. Your financial professional may then present you with a variety of investment options sui",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 6,
+          "cells": {
+            "A": {
+              "value": "The illustrations we create are based on information provided by you and it is important that it is ",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "A": {
+              "value": "the illustrations will not be valid.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "A": {
+              "value": "Segment Allocation",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Asset Location",
+              "is_formula": false
+            },
+            "J": {
+              "value": "Personalized Implementation",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "A": {
+              "value": "We design your segment allocation around a series",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Depending on your situation, each",
+              "is_formula": false
+            },
+            "J": {
+              "value": "Your financial professional holds insurance",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "A": {
+              "value": "of assumptions resulting in a hypothetical illustration.",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Advanced Time Segmentation\n® strategy will be",
+              "is_formula": false
+            },
+            "J": {
+              "value": "licenses in their respective states. This provides",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "A": {
+              "value": "You will work with your financial professional to",
+              "is_formula": false
+            },
+            "F": {
+              "value": "carefully analyzed to determine whether it",
+              "is_formula": false
+            },
+            "J": {
+              "value": "considerable flexibility in implementing your",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "A": {
+              "value": "determine the time horizon, representative portfolio",
+              "is_formula": false
+            },
+            "F": {
+              "value": "should be funded with taxable, tax-deferred,",
+              "is_formula": false
+            },
+            "J": {
+              "value": "strategy.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "A": {
+              "value": "allocations, and series of time segments suited",
+              "is_formula": false
+            },
+            "F": {
+              "value": "or tax-free account registrations. Advanced",
+              "is_formula": false
+            },
+            "J": {
+              "value": "You and your financial professional can",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "A": {
+              "value": "to your situation. The resulting retirement analysis",
+              "is_formula": false
+            },
+            "F": {
+              "value": "planning strategies may require that a segment",
+              "is_formula": false
+            },
+            "J": {
+              "value": "determine which segments are best suited",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "A": {
+              "value": "lays the framework for ongoing discussions with",
+              "is_formula": false
+            },
+            "F": {
+              "value": "is funded with more than one registration type.",
+              "is_formula": false
+            },
+            "J": {
+              "value": "for fee-based accounts, brokerage accounts, or",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "A": {
+              "value": "your financial professional.",
+              "is_formula": false
+            },
+            "F": {
+              "value": "This approach is called blending the segments.",
+              "is_formula": false
+            },
+            "J": {
+              "value": "insurance and annuities.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "A": {
+              "value": "When reviewing your analysis, it is important to",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Brokerage Services",
+              "is_formula": false
+            },
+            "J": {
+              "value": "Insurance and Annuities",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "A": {
+              "value": "recognize that the analysis is simply an illustration,",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Your financial professional may be a registered",
+              "is_formula": false
+            },
+            "J": {
+              "value": "As a licensed insurance agent, your financial",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 20,
+          "cells": {
+            "A": {
+              "value": "and there is no guarantee that the potential",
+              "is_formula": false
+            },
+            "F": {
+              "value": "representative of a broker/dealer,",
+              "is_formula": false
+            },
+            "J": {
+              "value": "professional has the ability to offer fixed,",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 21,
+          "cells": {
+            "A": {
+              "value": "outcomes presented will occur.",
+              "is_formula": false
+            },
+            "F": {
+              "value": "which means they can offer brokerage",
+              "is_formula": false
+            },
+            "J": {
+              "value": "indexed, and variable annuities; life insurance;",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 22,
+          "cells": {
+            "A": {
+              "value": "Fee-Based Services",
+              "is_formula": false
+            },
+            "F": {
+              "value": "services including mutual funds, equities, fixed",
+              "is_formula": false
+            },
+            "J": {
+              "value": "and long term care insurance.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 23,
+          "cells": {
+            "A": {
+              "value": "Your financial professional is an investment",
+              "is_formula": false
+            },
+            "F": {
+              "value": "income products, REITs, and alternative",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 24,
+          "cells": {
+            "A": {
+              "value": "adviser representative, which means they can",
+              "is_formula": false
+            },
+            "F": {
+              "value": "investments.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 25,
+          "cells": {
+            "A": {
+              "value": "offer a wide variety of fee- based managed",
+              "is_formula": false
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 0
+    },
+    {
+      "name": "5",
+      "max_row": 67,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 3,
+          "cells": {
+            "A": {
+              "value": "Investor Profile",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 4,
+          "cells": {
+            "A": {
+              "value": "Name",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Strategy Start Age",
+              "is_formula": false
+            },
+            "E": {
+              "value": "Retirement Year",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Age at Retirement",
+              "is_formula": false
+            },
+            "K": {
+              "value": "Assets",
+              "is_formula": false
+            },
+            "N": {
+              "value": "=SUM(F11:F40)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 5,
+          "cells": {
+            "A": {
+              "value": "Joint",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 6,
+          "cells": {
+            "A": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "C": {
+              "value": "68",
+              "is_formula": false
+            },
+            "E": {
+              "value": "2025",
+              "is_formula": false
+            },
+            "G": {
+              "value": "=C6+(E6-YEAR(TODAY()))",
+              "is_formula": true
+            },
+            "K": {
+              "value": "Liabilities",
+              "is_formula": false
+            },
+            "N": {
+              "value": "=SUM(F45:F54)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "A": {
+              "value": "Mary",
+              "is_formula": false
+            },
+            "C": {
+              "value": "58",
+              "is_formula": false
+            },
+            "E": {
+              "value": "2025",
+              "is_formula": false
+            },
+            "G": {
+              "value": "=C7+(E7-YEAR(TODAY()))",
+              "is_formula": true
+            },
+            "K": {
+              "value": "Net Worth",
+              "is_formula": false
+            },
+            "N": {
+              "value": "=N4-N6",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 8,
+          "cells": {
+            "K": {
+              "value": "Available for Retirement",
+              "is_formula": false
+            },
+            "N": {
+              "value": "=SUMIF(G11:G40,\"Yes\",F11:F40)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "A": {
+              "value": "Assets",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "A": {
+              "value": "Description",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Owner",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Registration",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Value",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Available for Retirement",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "A": {
+              "value": "Pershing IRA",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "IRA: Traditional",
+              "is_formula": false
+            },
+            "F": {
+              "value": "450100",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            },
+            "K": {
+              "value": "Assets Available For",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "A": {
+              "value": "ML CMA",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Non-Qualified",
+              "is_formula": false
+            },
+            "F": {
+              "value": "1100000",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            },
+            "K": {
+              "value": "Retirement",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "A": {
+              "value": "ML CMA - For Real Estate",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Non-Qualified",
+              "is_formula": false
+            },
+            "F": {
+              "value": "500000",
+              "is_formula": false
+            },
+            "G": {
+              "value": "No",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "A": {
+              "value": "Prudential IRA",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "F": {
+              "value": "543069.59",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "A": {
+              "value": "Great West / Protective",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "IRA: Traditional ",
+              "is_formula": false
+            },
+            "F": {
+              "value": "169730",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "A": {
+              "value": "Brighthouse",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "F": {
+              "value": "55000",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "A": {
+              "value": "Jackson National",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "F": {
+              "value": "37275",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "A": {
+              "value": "Ibonds",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Joint",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Non-Qualified",
+              "is_formula": false
+            },
+            "F": {
+              "value": "60000",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "A": {
+              "value": "Pershing IRA",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Mary",
+              "is_formula": false
+            },
+            "D": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "F": {
+              "value": "204776.81",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 20,
+          "cells": {
+            "A": {
+              "value": "Corebridge IRA",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Mary",
+              "is_formula": false
+            },
+            "D": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "F": {
+              "value": "99003",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 21,
+          "cells": {
+            "A": {
+              "value": "Rental Properties",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Joint",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Real Estate",
+              "is_formula": false
+            },
+            "F": {
+              "value": "1715000",
+              "is_formula": false
+            },
+            "G": {
+              "value": "No",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 22,
+          "cells": {
+            "A": {
+              "value": "Universal Life",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Non-Qualified",
+              "is_formula": false
+            },
+            "F": {
+              "value": "31000",
+              "is_formula": false
+            },
+            "G": {
+              "value": "No",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 23,
+          "cells": {
+            "A": {
+              "value": "Misc. Bank",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Non-Qualified",
+              "is_formula": false
+            },
+            "F": {
+              "value": "37500",
+              "is_formula": false
+            },
+            "G": {
+              "value": "No",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 24,
+          "cells": {
+            "A": {
+              "value": "My Eye Dr. Stock",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Non-Qualified",
+              "is_formula": false
+            },
+            "F": {
+              "value": "50000",
+              "is_formula": false
+            },
+            "G": {
+              "value": "No",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 25,
+          "cells": {
+            "A": {
+              "value": "My Eye Dr. 401k",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "D": {
+              "value": "401k",
+              "is_formula": false
+            },
+            "F": {
+              "value": "25000",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Yes",
+              "is_formula": false
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 117
+    },
+    {
+      "name": "Calcs",
+      "max_row": 43,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 1,
+          "cells": {
+            "G": {
+              "value": "<openpyxl.worksheet.formula.ArrayFormula object at 0x000001E6EDB60590>",
+              "is_formula": false
+            },
+            "H": {
+              "value": "<openpyxl.worksheet.formula.ArrayFormula object at 0x000001E6EDA19F10>",
+              "is_formula": false
+            },
+            "I": {
+              "value": "<openpyxl.worksheet.formula.ArrayFormula object at 0x000001E6EDB91790>",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G1=\"\",\"\",G1&\" (\"&H1&\", \"&I1&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "<openpyxl.worksheet.formula.ArrayFormula object at 0x000001E6EDB60EF0>",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 2,
+          "cells": {
+            "G": {
+              "value": "ML CMA",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Non-Qualified",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G2=\"\",\"\",G2&\" (\"&H2&\", \"&I2&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "1100000",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 3,
+          "cells": {
+            "B": {
+              "value": "Segment",
+              "is_formula": false
+            },
+            "E": {
+              "value": "Amount",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Prudential IRA",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "I": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G3=\"\",\"\",G3&\" (\"&H3&\", \"&I3&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "543069.59",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 4,
+          "cells": {
+            "B": {
+              "value": "Taxable",
+              "is_formula": false
+            },
+            "E": {
+              "value": "=SUMIFS('5'!F11:F40,'5'!D11:D40,\"Non-Qualified\",'5'!G11:G40,\"Yes\")",
+              "is_formula": true
+            },
+            "G": {
+              "value": "Great West / Protective",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "I": {
+              "value": "IRA: Traditional ",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G4=\"\",\"\",G4&\" (\"&H4&\", \"&I4&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "169730",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 5,
+          "cells": {
+            "B": {
+              "value": "Tax-Deferred",
+              "is_formula": false
+            },
+            "E": {
+              "value": "='5'!N8-E4-E6",
+              "is_formula": true
+            },
+            "G": {
+              "value": "Brighthouse",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "I": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G5=\"\",\"\",G5&\" (\"&H5&\", \"&I5&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "55000",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 6,
+          "cells": {
+            "B": {
+              "value": "Tax Free",
+              "is_formula": false
+            },
+            "E": {
+              "value": "=SUMIFS('5'!F11:F40,'5'!D11:D40,\"IRA: Roth\",'5'!G11:G40,\"Yes\")",
+              "is_formula": true
+            },
+            "G": {
+              "value": "Jackson National",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "I": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G6=\"\",\"\",G6&\" (\"&H6&\", \"&I6&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "37275",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "G": {
+              "value": "Ibonds",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Joint",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Non-Qualified",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G7=\"\",\"\",G7&\" (\"&H7&\", \"&I7&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "60000",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 8,
+          "cells": {
+            "G": {
+              "value": "Pershing IRA",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Mary",
+              "is_formula": false
+            },
+            "I": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G8=\"\",\"\",G8&\" (\"&H8&\", \"&I8&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "204776.81",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "G": {
+              "value": "Corebridge IRA",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Mary",
+              "is_formula": false
+            },
+            "I": {
+              "value": "IRA-Traditional",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G9=\"\",\"\",G9&\" (\"&H9&\", \"&I9&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "99003",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "G": {
+              "value": "My Eye Dr. 401k",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Edward",
+              "is_formula": false
+            },
+            "I": {
+              "value": "401k",
+              "is_formula": false
+            },
+            "J": {
+              "value": "=IF(G10=\"\",\"\",G10&\" (\"&H10&\", \"&I10&\")\")",
+              "is_formula": true
+            },
+            "K": {
+              "value": "25000",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "J": {
+              "value": "=IF(G11=\"\",\"\",G11&\" (\"&H11&\", \"&I11&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "J": {
+              "value": "=IF(G12=\"\",\"\",G12&\" (\"&H12&\", \"&I12&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "J": {
+              "value": "=IF(G13=\"\",\"\",G13&\" (\"&H13&\", \"&I13&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "J": {
+              "value": "=IF(G14=\"\",\"\",G14&\" (\"&H14&\", \"&I14&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "J": {
+              "value": "=IF(G15=\"\",\"\",G15&\" (\"&H15&\", \"&I15&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "J": {
+              "value": "=IF(G16=\"\",\"\",G16&\" (\"&H16&\", \"&I16&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "J": {
+              "value": "=IF(G17=\"\",\"\",G17&\" (\"&H17&\", \"&I17&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "J": {
+              "value": "=IF(G18=\"\",\"\",G18&\" (\"&H18&\", \"&I18&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "J": {
+              "value": "=IF(G19=\"\",\"\",G19&\" (\"&H19&\", \"&I19&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 20,
+          "cells": {
+            "J": {
+              "value": "=IF(G20=\"\",\"\",G20&\" (\"&H20&\", \"&I20&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 21,
+          "cells": {
+            "J": {
+              "value": "=IF(G21=\"\",\"\",G21&\" (\"&H21&\", \"&I21&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 22,
+          "cells": {
+            "J": {
+              "value": "=IF(G22=\"\",\"\",G22&\" (\"&H22&\", \"&I22&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 23,
+          "cells": {
+            "J": {
+              "value": "=IF(G23=\"\",\"\",G23&\" (\"&H23&\", \"&I23&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 24,
+          "cells": {
+            "J": {
+              "value": "=IF(G24=\"\",\"\",G24&\" (\"&H24&\", \"&I24&\")\")",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 25,
+          "cells": {
+            "J": {
+              "value": "=IF(G25=\"\",\"\",G25&\" (\"&H25&\", \"&I25&\")\")",
+              "is_formula": true
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 0
+    },
+    {
+      "name": "6",
+      "max_row": 30,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 2,
+          "cells": {
+            "A": {
+              "value": "Hypothetical Cash Flow Summary - Part 1",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 3,
+          "cells": {
+            "A": {
+              "value": "Additions to your portfolio are treated as negative values, while withdrawals are treated as positiv",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 4,
+          "cells": {
+            "A": {
+              "value": "withdrawals to your portfolio. Portfolio withdrawals are not reflective of fees or taxes. Ordinary i",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 5,
+          "cells": {
+            "A": {
+              "value": "Generally, income sources (such as employment income, Social Security, pensions, and/or rental incom",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 6,
+          "cells": {
+            "A": {
+              "value": "sources equals Direct Income. The sum of the Direct Income and Portfolio Withdrawals (Additions) col",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "A": {
+              "value": "Income Sources",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 8,
+          "cells": {
+            "A": {
+              "value": "Year",
+              "is_formula": false
+            },
+            "B": {
+              "value": "Age",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Salary",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Social Security",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Salary2",
+              "is_formula": false
+            },
+            "J": {
+              "value": "Rental Income",
+              "is_formula": false
+            },
+            "K": {
+              "value": "Interest",
+              "is_formula": false
+            },
+            "L": {
+              "value": "Total Direct Income",
+              "is_formula": false
+            },
+            "M": {
+              "value": "Withdrawals (Additions)",
+              "is_formula": false
+            },
+            "N": {
+              "value": "TOTAL INCOME",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "B": {
+              "value": "=IF('5'!A6=\"\",\"\",'5'!A6)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF('5'!A7=\"\",\"\",'5'!A7)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF($B9=\"\",\"\",IF(COUNTIF('5'!$I$58:$I$67,D$8&$B9)>0,$B9,\"\"))",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF($C9=\"\",\"\",IF(COUNTIF('5'!$I$57:$I$66,D$8&$C9)>0,$C9,\"\"))",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF($B9=\"\",\"\",IF(COUNTIF('5'!$I$58:$I$67,F$8&$B9)>0,$B9,\"\"))",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF($C9=\"\",\"\",IF(COUNTIF('5'!$I$58:$I$67,F$8&$C9)>0,$C9,\"\"))",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF($B9=\"\",\"\",IF(COUNTIF('5'!$I$58:$I$67,H$8&$B9)>0,$B9,\"\"))",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF($C9=\"\",\"\",IF(COUNTIF('5'!$I$58:$I$67,H$8&$C9)>0,$C9,\"\"))",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J8=\"\",\"\",IFERROR(VLOOKUP(J8,'5'!$B$58:$C$65,2,FALSE),\"\"))",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K8=\"\",\"\",IFERROR(VLOOKUP(K8,'5'!$B$58:$C$65,2,FALSE),\"\"))",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "A": {
+              "value": "1",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF('5'!G6=\"\",\"\",'5'!G6)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF('5'!G7=\"\",\"\",'5'!G7)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B10>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B10<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C10>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C10<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B10>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B10<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C10>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C10<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B10>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B10<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C10>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C10<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B10,IF(J$9=$C$9,$C10,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B10,IF(K$9=$C$9,$C10,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D10:K10)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A10,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L10+M10",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "A": {
+              "value": "2",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B10=\"\",\"\",B10+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C10=\"\",\"\",C10+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B11>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B11<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C11>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C11<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B11>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B11<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C11>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C11<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B11>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B11<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C11>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C11<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B11,IF(J$9=$C$9,$C11,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B11,IF(K$9=$C$9,$C11,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D11:K11)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A11,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L11+M11",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "A": {
+              "value": "3",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B11=\"\",\"\",B11+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C11=\"\",\"\",C11+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B12>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B12<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C12>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C12<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B12>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B12<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C12>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C12<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B12>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B12<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C12>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C12<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B12,IF(J$9=$C$9,$C12,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B12,IF(K$9=$C$9,$C12,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D12:K12)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A12,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L12+M12",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "A": {
+              "value": "4",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B12=\"\",\"\",B12+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C12=\"\",\"\",C12+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B13>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B13<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C13>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C13<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B13>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B13<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C13>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C13<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B13>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B13<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C13>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C13<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B13,IF(J$9=$C$9,$C13,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B13,IF(K$9=$C$9,$C13,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D13:K13)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A13,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L13+M13",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "A": {
+              "value": "5",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B13=\"\",\"\",B13+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C13=\"\",\"\",C13+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B14>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B14<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C14>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C14<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B14>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B14<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C14>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C14<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B14>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B14<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C14>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C14<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B14,IF(J$9=$C$9,$C14,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B14,IF(K$9=$C$9,$C14,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D14:K14)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A14,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L14+M14",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "A": {
+              "value": "6",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B14=\"\",\"\",B14+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C14=\"\",\"\",C14+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B15>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B15<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C15>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C15<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B15>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B15<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C15>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C15<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B15>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B15<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C15>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C15<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B15,IF(J$9=$C$9,$C15,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B15,IF(K$9=$C$9,$C15,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D15:K15)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A15,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L15+M15",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "A": {
+              "value": "7",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B15=\"\",\"\",B15+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C15=\"\",\"\",C15+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B16>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B16<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C16>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C16<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B16>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B16<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C16>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C16<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B16>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B16<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C16>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C16<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B16,IF(J$9=$C$9,$C16,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B16,IF(K$9=$C$9,$C16,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D16:K16)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A16,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L16+M16",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "A": {
+              "value": "8",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B16=\"\",\"\",B16+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C16=\"\",\"\",C16+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B17>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B17<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C17>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C17<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B17>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B17<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C17>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C17<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B17>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B17<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C17>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C17<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B17,IF(J$9=$C$9,$C17,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B17,IF(K$9=$C$9,$C17,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D17:K17)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A17,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L17+M17",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "A": {
+              "value": "9",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B17=\"\",\"\",B17+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C17=\"\",\"\",C17+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B18>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B18<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C18>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C18<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B18>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B18<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C18>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C18<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B18>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B18<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C18>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C18<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B18,IF(J$9=$C$9,$C18,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B18,IF(K$9=$C$9,$C18,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D18:K18)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A18,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L18+M18",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "A": {
+              "value": "10",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B18=\"\",\"\",B18+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C18=\"\",\"\",C18+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B19>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B19<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C19>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C19<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B19>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B19<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C19>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C19<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B19>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B19<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C19>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C19<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B19,IF(J$9=$C$9,$C19,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B19,IF(K$9=$C$9,$C19,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D19:K19)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A19,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L19+M19",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 20,
+          "cells": {
+            "A": {
+              "value": "11",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B19=\"\",\"\",B19+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C19=\"\",\"\",C19+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B20>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B20<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C20>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C20<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B20>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B20<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C20>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C20<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B20>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B20<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C20>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C20<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B20,IF(J$9=$C$9,$C20,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B20,IF(K$9=$C$9,$C20,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D20:K20)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A20,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L20+M20",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 21,
+          "cells": {
+            "A": {
+              "value": "12",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B20=\"\",\"\",B20+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C20=\"\",\"\",C20+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B21>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B21<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C21>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C21<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B21>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B21<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C21>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C21<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B21>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B21<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C21>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C21<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B21,IF(J$9=$C$9,$C21,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B21,IF(K$9=$C$9,$C21,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D21:K21)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A21,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L21+M21",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 22,
+          "cells": {
+            "A": {
+              "value": "13",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B21=\"\",\"\",B21+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C21=\"\",\"\",C21+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B22>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B22<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C22>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C22<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B22>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B22<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C22>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C22<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B22>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B22<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C22>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C22<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B22,IF(J$9=$C$9,$C22,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B22,IF(K$9=$C$9,$C22,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D22:K22)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A22,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L22+M22",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 23,
+          "cells": {
+            "A": {
+              "value": "14",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B22=\"\",\"\",B22+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C22=\"\",\"\",C22+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B23>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B23<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C23>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C23<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B23>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B23<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C23>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C23<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B23>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B23<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C23>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C23<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B23,IF(J$9=$C$9,$C23,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B23,IF(K$9=$C$9,$C23,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D23:K23)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A23,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L23+M23",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 24,
+          "cells": {
+            "A": {
+              "value": "15",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B23=\"\",\"\",B23+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C23=\"\",\"\",C23+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "=IF(D$9=\"\",0,IF(AND($B24>=INDEX('5'!$F$58:$F$67,MATCH(D$8&D$9,'5'!$I$58:$I$67,0),1),$B24<=INDEX('5'!",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=IF(E$9=\"\",0,IF(AND($C24>=INDEX('5'!$F$58:$F$67,MATCH(D$8&E$9,'5'!$I$58:$I$67,0),1),$C24<=INDEX('5'!",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF(F$9=\"\",0,IF(AND($B24>=INDEX('5'!$F$58:$F$67,MATCH(F$8&F$9,'5'!$I$58:$I$67,0),1),$B24<=INDEX('5'!",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF(G$9=\"\",0,IF(AND($C24>=INDEX('5'!$F$58:$F$67,MATCH(F$8&G$9,'5'!$I$58:$I$67,0),1),$C24<=INDEX('5'!",
+              "is_formula": true
+            },
+            "H": {
+              "value": "=IF(H$9=\"\",0,IF(AND($B24>=INDEX('5'!$F$58:$F$67,MATCH(H$8&H$9,'5'!$I$58:$I$67,0),1),$B24<=INDEX('5'!",
+              "is_formula": true
+            },
+            "I": {
+              "value": "=IF(I$9=\"\",0,IF(AND($C24>=INDEX('5'!$F$58:$F$67,MATCH(H$8&I$9,'5'!$I$58:$I$67,0),1),$C24<=INDEX('5'!",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=IF(J$9=\"\",0,IF(OR(J$9=\"Joint\",AND(IF(J$9=$B$9,$B24,IF(J$9=$C$9,$C24,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "K": {
+              "value": "=IF(K$9=\"\",0,IF(OR(K$9=\"Joint\",AND(IF(K$9=$B$9,$B24,IF(K$9=$C$9,$C24,-1))>=INDEX('5'!$F$58:$F$67,MAT",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=SUM(D24:K24)",
+              "is_formula": true
+            },
+            "M": {
+              "value": "=IFERROR(-VLOOKUP(\"Year \"&A24,'9'!$A$11:$N$32,14,FALSE),0)",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=L24+M24",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 25,
+          "cells": {
+            "A": {
+              "value": "See Important Disclosures section in this Report for explanations of assumptions, limitations and me",
+              "is_formula": false
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 4
+    },
+    {
+      "name": "7",
+      "max_row": 31,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 2,
+          "cells": {
+            "A": {
+              "value": "Hypothetical Cash Flow Summary - Part 2",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 3,
+          "cells": {
+            "A": {
+              "value": "Additions to your portfolio are treated as positive values, while withdrawals are treated as negativ",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 4,
+          "cells": {
+            "A": {
+              "value": "additions and withdrawals to your portfolio. Portfolio withdrawals are not reflective of fees or tax",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 5,
+          "cells": {
+            "A": {
+              "value": "deferred investments.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "A": {
+              "value": "Generally, income sources (such as employment income, Social Security, pensions, and/or rental incom",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 8,
+          "cells": {
+            "A": {
+              "value": "income sources equals Direct Income. The sum of the Direct Income and Portfolio Additions (Withdrawa",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "A": {
+              "value": "column.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "A": {
+              "value": "Cash Flow - All Sources",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "M": {
+              "value": "$  — Savings  $  — Other Income  $  — Withdrawals",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "E": {
+              "value": "='6'!A10",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L10<=0,0,'6'!L10)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M10<=0,0,'6'!M10)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "E": {
+              "value": "='6'!A11",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L11<=0,0,'6'!L11)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M11<=0,0,'6'!M11)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "E": {
+              "value": "='6'!A12",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L12<=0,0,'6'!L12)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M12<=0,0,'6'!M12)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "E": {
+              "value": "='6'!A13",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L13<=0,0,'6'!L13)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M13<=0,0,'6'!M13)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "E": {
+              "value": "='6'!A14",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L14<=0,0,'6'!L14)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M14<=0,0,'6'!M14)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "E": {
+              "value": "='6'!A15",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L15<=0,0,'6'!L15)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M15<=0,0,'6'!M15)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "E": {
+              "value": "='6'!A16",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L16<=0,0,'6'!L16)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M16<=0,0,'6'!M16)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 20,
+          "cells": {
+            "E": {
+              "value": "='6'!A17",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L17<=0,0,'6'!L17)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M17<=0,0,'6'!M17)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 21,
+          "cells": {
+            "E": {
+              "value": "='6'!A18",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L18<=0,0,'6'!L18)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M18<=0,0,'6'!M18)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 22,
+          "cells": {
+            "E": {
+              "value": "='6'!A19",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L19<=0,0,'6'!L19)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M19<=0,0,'6'!M19)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 23,
+          "cells": {
+            "E": {
+              "value": "='6'!A20",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L20<=0,0,'6'!L20)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M20<=0,0,'6'!M20)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 24,
+          "cells": {
+            "E": {
+              "value": "='6'!A21",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L21<=0,0,'6'!L21)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M21<=0,0,'6'!M21)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 25,
+          "cells": {
+            "E": {
+              "value": "='6'!A22",
+              "is_formula": true
+            },
+            "F": {
+              "value": "=IF('6'!L22<=0,0,'6'!L22)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=IF('6'!M22<=0,0,'6'!M22)",
+              "is_formula": true
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 0
+    },
+    {
+      "name": "8",
+      "max_row": 31,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 2,
+          "cells": {
+            "A": {
+              "value": "Hypothetical 15-Years Illustration Overview",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 3,
+          "cells": {
+            "A": {
+              "value": "This page provides an illustrated overview of your retirement strategy over the next 15 years, and i",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 4,
+          "cells": {
+            "A": {
+              "value": "the different time segmented categories. It is a hypothetical illustration of your portfolio value o",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 5,
+          "cells": {
+            "A": {
+              "value": "The rates of return on this portfolio are for illustration purposes only, based on the median result",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 6,
+          "cells": {
+            "A": {
+              "value": "historical-driven predictions for risks & returns with some controlled randomness, to generate a ran",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "A": {
+              "value": "on the portfolio as a whole and on any given segment will vary from year to year and may be negative",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "A": {
+              "value": "Portfolio Summary",
+              "is_formula": false
+            },
+            "I": {
+              "value": "  Assets Available For Retirement",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "A": {
+              "value": "Description",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Lifetime Income",
+              "is_formula": false
+            },
+            "E": {
+              "value": "Segments",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Total",
+              "is_formula": false
+            },
+            "L": {
+              "value": "Segment Categories",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "A": {
+              "value": "Starting Value",
+              "is_formula": false
+            },
+            "C": {
+              "value": "679738",
+              "is_formula": false
+            },
+            "E": {
+              "value": "=G12-C12",
+              "is_formula": true
+            },
+            "G": {
+              "value": "='5'!N8",
+              "is_formula": true
+            },
+            "K": {
+              "value": "='9'!D9",
+              "is_formula": true
+            },
+            "L": {
+              "value": "Lifetime Income",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "A": {
+              "value": "Savings",
+              "is_formula": false
+            },
+            "C": {
+              "value": "-",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            },
+            "J": {
+              "value": "Total:\n100%",
+              "is_formula": false
+            },
+            "K": {
+              "value": "='9'!F9",
+              "is_formula": true
+            },
+            "L": {
+              "value": "Fixed Income",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "A": {
+              "value": "Withdrawals",
+              "is_formula": false
+            },
+            "C": {
+              "value": "=-SUM('9'!D13:E19)-SUM('9'!D23:E30)",
+              "is_formula": true
+            },
+            "E": {
+              "value": "=-SUM('9'!F13:M19)-SUM('9'!F23:M30)",
+              "is_formula": true
+            },
+            "G": {
+              "value": "=E14+C14",
+              "is_formula": true
+            },
+            "K": {
+              "value": "='9'!I9",
+              "is_formula": true
+            },
+            "L": {
+              "value": "Balanced",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "A": {
+              "value": "Ending Value",
+              "is_formula": false
+            },
+            "E": {
+              "value": "='9'!N31",
+              "is_formula": true
+            },
+            "K": {
+              "value": "='9'!J9",
+              "is_formula": true
+            },
+            "L": {
+              "value": "Long-Term Growth",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "K": {
+              "value": "='9'!L9",
+              "is_formula": true
+            },
+            "L": {
+              "value": "Alternative",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "A": {
+              "value": "Portfolio Values vs. Inflation",
+              "is_formula": false
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 17
+    },
+    {
+      "name": "9",
+      "max_row": 34,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 2,
+          "cells": {
+            "A": {
+              "value": "Hypothetical 15-Years Illustration",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 3,
+          "cells": {
+            "A": {
+              "value": "This page illustrates the combination of up to five different time segmented categories for your por",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 4,
+          "cells": {
+            "A": {
+              "value": "A segment may consist of an accumulation period in which it grows at various rates of return, and al",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 5,
+          "cells": {
+            "A": {
+              "value": "purely hypothetical, based on your expected additions and withdrawals, as well as the median results",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 6,
+          "cells": {
+            "A": {
+              "value": "historical-driven predictions for risks & returns with some controlled randomness, to generate a ran",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 8,
+          "cells": {
+            "A": {
+              "value": "Total Portfolio Value",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Lifetime Income",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Fixed Income",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Balanced",
+              "is_formula": false
+            },
+            "J": {
+              "value": "Long-Term Growth",
+              "is_formula": false
+            },
+            "L": {
+              "value": "Alternative",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "B": {
+              "value": "='8'!G12",
+              "is_formula": true
+            },
+            "D": {
+              "value": "685998",
+              "is_formula": false
+            },
+            "F": {
+              "value": "400000",
+              "is_formula": false
+            },
+            "H": {
+              "value": "Transfer",
+              "is_formula": false
+            },
+            "I": {
+              "value": "440000",
+              "is_formula": false
+            },
+            "J": {
+              "value": "519000",
+              "is_formula": false
+            },
+            "L": {
+              "value": "685998",
+              "is_formula": false
+            },
+            "N": {
+              "value": "=F9+I9+J9+L9",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "A": {
+              "value": "Hypothetical Growth Rate",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0.04",
+              "is_formula": false
+            },
+            "I": {
+              "value": "0.047",
+              "is_formula": false
+            },
+            "J": {
+              "value": "0.072",
+              "is_formula": false
+            },
+            "L": {
+              "value": "0.079",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "B": {
+              "value": "Age",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Segment 1a",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Segment 1b",
+              "is_formula": false
+            },
+            "I": {
+              "value": "Segment 2",
+              "is_formula": false
+            },
+            "J": {
+              "value": "Segment 3a",
+              "is_formula": false
+            },
+            "L": {
+              "value": "Segment 3b",
+              "is_formula": false
+            },
+            "N": {
+              "value": "Savings Withdrawals",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "B": {
+              "value": "=IF('5'!A6=\"\",\"\",'5'!A6)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF('5'!A7=\"\",\"\",'5'!A7)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "A": {
+              "value": "Year 1",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B12=\"\",\"\",'5'!G6)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C12=\"\",\"\",'5'!G7)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "F": {
+              "value": "=IF($F$9=\"\",0,PMT($F$10,7,$F$9,-$F$20))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "-34300",
+              "is_formula": false
+            },
+            "N": {
+              "value": "=SUM(D13:M13)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "A": {
+              "value": "Year 2",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B13=\"\",\"\",B13+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C13=\"\",\"\",C13+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "F": {
+              "value": "=IF($F$9=\"\",0,PMT($F$10,7,$F$9,-$F$20))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L13",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D14:M14)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "A": {
+              "value": "Year 3",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B14=\"\",\"\",B14+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C14=\"\",\"\",C14+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "F": {
+              "value": "=IF($F$9=\"\",0,PMT($F$10,7,$F$9,-$F$20))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L14",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D15:M15)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "A": {
+              "value": "Year 4",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B15=\"\",\"\",B15+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C15=\"\",\"\",C15+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "F": {
+              "value": "=IF($F$9=\"\",0,PMT($F$10,7,$F$9,-$F$20))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L15",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D16:M16)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "A": {
+              "value": "Year 5",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B16=\"\",\"\",B16+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C16=\"\",\"\",C16+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "F": {
+              "value": "=IF($F$9=\"\",0,PMT($F$10,7,$F$9,-$F$20))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L16",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D17:M17)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "A": {
+              "value": "Year 6",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B17=\"\",\"\",B17+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C17=\"\",\"\",C17+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "F": {
+              "value": "=IF($F$9=\"\",0,PMT($F$10,7,$F$9,-$F$20))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L17",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D18:M18)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "A": {
+              "value": "Year 7",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B18=\"\",\"\",B18+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C18=\"\",\"\",C18+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "F": {
+              "value": "=IF($F$9=\"\",0,PMT($F$10,7,$F$9,-$F$20))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L18",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D19:M19)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 20,
+          "cells": {
+            "A": {
+              "value": "Value after 7 years",
+              "is_formula": false
+            },
+            "D": {
+              "value": "=SUM(D13:D19)",
+              "is_formula": true
+            },
+            "F": {
+              "value": "306",
+              "is_formula": false
+            },
+            "I": {
+              "value": "=FV($I$10,7,0,-$I$9)",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=FV($J$10,7,0,-$J$9)",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=P19",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D20:M20)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 21,
+          "cells": {
+            "A": {
+              "value": "Transfers",
+              "is_formula": false
+            },
+            "H": {
+              "value": "600000",
+              "is_formula": false
+            },
+            "I": {
+              "value": "-600000",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 22,
+          "cells": {
+            "A": {
+              "value": "Value after transfers",
+              "is_formula": false
+            },
+            "F": {
+              "value": "306",
+              "is_formula": false
+            },
+            "H": {
+              "value": "600000",
+              "is_formula": false
+            },
+            "I": {
+              "value": "=SUM(I20:I21)",
+              "is_formula": true
+            },
+            "J": {
+              "value": "=J20",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L20",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D22:M22)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 23,
+          "cells": {
+            "A": {
+              "value": "Year 8",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B19=\"\",\"\",B19+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C19=\"\",\"\",C19+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "H": {
+              "value": "=IF($H$22=\"\",0,PMT($F$10,8,$H$22,-$H$31))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "-43148",
+              "is_formula": false
+            },
+            "N": {
+              "value": "=SUM(D23:M23)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 24,
+          "cells": {
+            "A": {
+              "value": "Year 9",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B23=\"\",\"\",B23+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C23=\"\",\"\",C23+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "H": {
+              "value": "=IF($H$22=\"\",0,PMT($F$10,8,$H$22,-$H$31))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L23",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D24:M24)",
+              "is_formula": true
+            }
+          }
+        },
+        {
+          "row": 25,
+          "cells": {
+            "A": {
+              "value": "Year 10",
+              "is_formula": false
+            },
+            "B": {
+              "value": "=IF(B24=\"\",\"\",B24+1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "=IF(C24=\"\",\"\",C24+1)",
+              "is_formula": true
+            },
+            "D": {
+              "value": "-44200",
+              "is_formula": false
+            },
+            "H": {
+              "value": "=IF($H$22=\"\",0,PMT($F$10,8,$H$22,-$H$31))",
+              "is_formula": true
+            },
+            "L": {
+              "value": "=L24",
+              "is_formula": true
+            },
+            "N": {
+              "value": "=SUM(D25:M25)",
+              "is_formula": true
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 99
+    },
+    {
+      "name": "10",
+      "max_row": 38,
+      "max_column": 22,
+      "data_rows": [
+        {
+          "row": 2,
+          "cells": {
+            "A": {
+              "value": "Proposed Account Allocation",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 3,
+          "cells": {
+            "A": {
+              "value": "This page illustrates the proposed allocation of your accounts to the various segment categories. Th",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 4,
+          "cells": {
+            "A": {
+              "value": "financial advisor to determine the appropriate allocation strategy for each account.",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 6,
+          "cells": {
+            "A": {
+              "value": "Assets",
+              "is_formula": false
+            },
+            "B": {
+              "value": "Amount",
+              "is_formula": false
+            },
+            "C": {
+              "value": "Lifetime Income",
+              "is_formula": false
+            },
+            "D": {
+              "value": "Fixed Income",
+              "is_formula": false
+            },
+            "E": {
+              "value": "Balanced",
+              "is_formula": false
+            },
+            "F": {
+              "value": "Long-Term Growth",
+              "is_formula": false
+            },
+            "G": {
+              "value": "Alternative",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 7,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J1=\"\",\"\",Calcs!J1)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K1=\"\",0,Calcs!K1)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 8,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J2=\"\",\"\",Calcs!J2)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K2=\"\",0,Calcs!K2)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 9,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J3=\"\",\"\",Calcs!J3)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K3=\"\",0,Calcs!K3)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 10,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J4=\"\",\"\",Calcs!J4)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K4=\"\",0,Calcs!K4)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 11,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J5=\"\",\"\",Calcs!J5)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K5=\"\",0,Calcs!K5)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 12,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J6=\"\",\"\",Calcs!J6)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K6=\"\",0,Calcs!K6)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 13,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J7=\"\",\"\",Calcs!J7)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K7=\"\",0,Calcs!K7)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 14,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J8=\"\",\"\",Calcs!J8)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K8=\"\",0,Calcs!K8)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 15,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J9=\"\",\"\",Calcs!J9)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K9=\"\",0,Calcs!K9)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 16,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J10=\"\",\"\",Calcs!J10)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K10=\"\",0,Calcs!K10)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 17,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J11=\"\",\"\",Calcs!J11)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K11=\"\",0,Calcs!K11)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 18,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J12=\"\",\"\",Calcs!J12)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K12=\"\",0,Calcs!K12)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 19,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J13=\"\",\"\",Calcs!J13)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K13=\"\",0,Calcs!K13)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 20,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J14=\"\",\"\",Calcs!J14)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K14=\"\",0,Calcs!K14)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 21,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J15=\"\",\"\",Calcs!J15)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K15=\"\",0,Calcs!K15)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 22,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J16=\"\",\"\",Calcs!J16)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K16=\"\",0,Calcs!K16)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 23,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J17=\"\",\"\",Calcs!J17)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K17=\"\",0,Calcs!K17)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 24,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J18=\"\",\"\",Calcs!J18)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K18=\"\",0,Calcs!K18)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        },
+        {
+          "row": 25,
+          "cells": {
+            "A": {
+              "value": "=IF(Calcs!J19=\"\",\"\",Calcs!J19)",
+              "is_formula": true
+            },
+            "B": {
+              "value": "=IF(Calcs!K19=\"\",0,Calcs!K19)",
+              "is_formula": true
+            },
+            "C": {
+              "value": "0",
+              "is_formula": false
+            },
+            "D": {
+              "value": "0",
+              "is_formula": false
+            },
+            "E": {
+              "value": "0",
+              "is_formula": false
+            },
+            "F": {
+              "value": "0",
+              "is_formula": false
+            },
+            "G": {
+              "value": "0",
+              "is_formula": false
+            }
+          }
+        }
+      ],
+      "merged_cells_count": 0
+    }
+  ],
+  "total_sheets": 11,
+  "sheet_names": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "Calcs",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ]
+}
